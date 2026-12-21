@@ -4,540 +4,169 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#f5f2ea">
-<meta name="description" content="Kansai Travel Guide. Discover Kyoto, Osaka, Japanese culture, hidden places and unforgettable journeys.">
-<title>Kansai Travel Guide | Kyoto & Osaka, Japan</title>
+<meta name="description" content="Discover Kyoto and Osaka with Kansai Travel Guide. Explore temples, food, culture and travel tips for your Japan trip.">
+<title>Kansai Travel Guide | Discover Kyoto & Osaka</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
-
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
-:root {
-  --bg:#f5f2ea;
-  --paper:#eae5d9;
-  --ink:#252d27;
-  --green:#283d32;
-  --red:#a64f3b;
-  --gold:#c3a276;
-  --muted:#77786e;
-  --line:#d8d2c5;
-}
-* {box-sizing:border-box}
-html {scroll-behavior:smooth}
-body {
-  margin:0;
-  background:var(--bg);
-  color:var(--ink);
-  font-family:'DM Sans',sans-serif;
-}
-a {color:inherit;text-decoration:none}
-img {display:block;width:100%;height:100%;object-fit:cover}
-.serif {font-family:'Playfair Display',serif}
-
-.announcement {
-  background:var(--green);
-  color:#f5f2ea;
-  text-align:center;
-  padding:11px;
-  font-size:9px;
-  letter-spacing:3px;
-}
-header {
-  height:86px;
-  padding:0 7%;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  border-bottom:1px solid var(--line);
-}
-.brand {
-  font:600 25px 'Playfair Display',serif;
-  letter-spacing:-.7px;
-}
-.brand span {color:var(--red)}
-nav {display:flex;gap:30px;align-items:center}
-nav a {
-  font-size:10px;
-  letter-spacing:1.5px;
-  text-transform:uppercase;
-}
-nav a:hover {color:var(--red)}
-nav .outline {border:1px solid var(--ink);padding:12px 16px}
-
-.hero {
-  min-height:700px;
-  display:flex;
-  align-items:center;
-  position:relative;
-  color:white;
-  background:
-    linear-gradient(90deg,rgba(18,29,23,.76),rgba(18,29,23,.23)),
-    url('https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=2200&q=90') center 48%/cover;
-}
-.hero-content {padding:90px 10%;max-width:850px}
-.eyebrow {
-  font-size:10px;
-  letter-spacing:4px;
-  text-transform:uppercase;
-}
-.hero .eyebrow {color:#e8c59b}
-.hero h1 {
-  font:500 clamp(58px,8vw,104px)/1.02 'Playfair Display',serif;
-  margin:25px 0;
-}
-.hero h1 em {font-weight:500}
-.hero p {
-  max-width:420px;
-  color:#eeeae1;
-  font-size:13px;
-  line-height:2.1;
-}
-.hero-actions {display:flex;gap:25px;align-items:center;margin-top:35px}
-.button-light {
-  background:var(--bg);
-  color:var(--ink);
-  padding:16px 23px;
-  font-size:10px;
-  letter-spacing:2px;
-}
-.hero-text-link {
-  font-size:10px;
-  letter-spacing:2px;
-  border-bottom:1px solid white;
-  padding-bottom:7px;
-}
-.hero-index {
-  position:absolute;
-  right:7%;
-  bottom:35px;
-  font-size:9px;
-  letter-spacing:3px;
-}
-
-.intro {
-  padding:115px 8%;
-  text-align:center;
-}
-.red {color:var(--red)}
-.intro h2 {
-  font:500 clamp(38px,5vw,59px)/1.2 'Playfair Display',serif;
-  margin:23px 0;
-}
-.rule {height:1px;width:45px;background:var(--gold);margin:28px auto}
-.intro p {
-  max-width:630px;
-  margin:auto;
-  color:var(--muted);
-  font-size:13px;
-  line-height:2.2;
-}
-
-.section {padding:40px 8% 110px}
-.section-head {
-  display:flex;
-  justify-content:space-between;
-  align-items:end;
-  margin-bottom:38px;
-}
-.section-head h2 {
-  font:500 clamp(39px,5vw,57px) 'Playfair Display',serif;
-  margin:12px 0 0;
-}
-.section-note {
-  color:var(--muted);
-  font-size:9px;
-  letter-spacing:2px;
-}
-.kyoto-grid {
-  display:grid;
-  grid-template-columns:1.3fr .7fr;
-  gap:25px;
-}
-.main-photo {
-  min-height:580px;
-  position:relative;
-  overflow:hidden;
-  color:white;
-}
-.main-photo img {position:absolute;inset:0;transition:.7s}
-.main-photo:hover img {transform:scale(1.04)}
-.main-photo:after {
-  content:"";
-  position:absolute;
-  inset:0;
-  background:linear-gradient(0deg,rgba(12,23,17,.8),transparent 65%);
-}
-.photo-caption {
-  position:absolute;
-  z-index:1;
-  bottom:35px;
-  left:35px;
-  right:30px;
-}
-.photo-caption span {
-  color:#e8c59b;
-  font-size:9px;
-  letter-spacing:3px;
-}
-.photo-caption h3 {
-  font:500 49px 'Playfair Display',serif;
-  margin:12px 0;
-}
-.photo-caption p {
-  max-width:420px;
-  font-size:12px;
-  line-height:1.9;
-  color:#eee;
-}
-.side-stories {display:flex;flex-direction:column;gap:25px}
-.story {flex:1}
-.story-image {height:210px;overflow:hidden}
-.story-image img {transition:.6s}
-.story:hover img {transform:scale(1.04)}
-.story .category {
-  margin-top:14px;
-  font-size:9px;
-  letter-spacing:2px;
-  color:var(--red);
-}
-.story h3 {
-  font:500 24px 'Playfair Display',serif;
-  margin:8px 0;
-}
-.story p {
-  font-size:11px;
-  color:var(--muted);
-  line-height:1.8;
-  margin:0;
-}
-
-.quote {
-  padding:95px 10%;
-  background:var(--green);
-  color:var(--bg);
-  text-align:center;
-}
-.quote .eyebrow {color:#d9b88d}
-.quote h2 {
-  font:500 clamp(35px,5vw,58px)/1.25 'Playfair Display',serif;
-  margin:25px auto;
-  max-width:850px;
-}
-.quote p {font-size:12px;color:#d4d9d0;line-height:2}
-
-.osaka {padding:115px 8%}
-.osaka-grid {
-  display:grid;
-  grid-template-columns:.85fr 1.15fr;
-  gap:60px;
-  align-items:center;
-}
-.osaka-copy h2 {
-  font:500 clamp(43px,5vw,62px)/1.12 'Playfair Display',serif;
-  margin:20px 0;
-}
-.osaka-copy p {
-  color:var(--muted);
-  font-size:13px;
-  line-height:2.1;
-}
-.osaka-copy a {
-  display:inline-block;
-  color:var(--red);
-  border-bottom:1px solid var(--red);
-  padding-bottom:8px;
-  margin-top:20px;
-  font-size:10px;
-  letter-spacing:2px;
-}
-.osaka-images {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:15px;
-}
-.osaka-images img {height:350px}
-.osaka-images img:last-child {margin-top:65px;height:290px}
-
-.guide {
-  background:var(--paper);
-  padding:100px 8%;
-}
-.guide-title {text-align:center;margin-bottom:50px}
-.guide-title h2 {
-  font:500 clamp(38px,5vw,55px) 'Playfair Display',serif;
-  margin:18px 0;
-}
-.guide-title p {font-size:12px;color:var(--muted)}
-.guide-grid {display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
-.guide-card {border-top:1px solid var(--line);padding-top:22px}
-.guide-card .number {
-  color:var(--red);
-  font:italic 25px 'Playfair Display',serif;
-}
-.guide-card h3 {
-  font:500 23px 'Playfair Display',serif;
-  margin:14px 0 8px;
-}
-.guide-card p {font-size:12px;color:var(--muted);line-height:2}
-
-.instagram {
-  margin:0 6% 100px;
-  min-height:370px;
-  display:flex;
-  justify-content:center;
-  align-items:center;
-  text-align:center;
-  color:white;
-  background:
-    linear-gradient(rgba(20,34,26,.75),rgba(20,34,26,.75)),
-    url('https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=1800&q=85') center/cover;
-}
-.instagram-content {padding:55px 20px}
-.instagram .eyebrow {color:#e5c49b}
-.instagram h2 {
-  font:500 clamp(38px,5vw,55px) 'Playfair Display',serif;
-  margin:20px 0;
-}
-.instagram p {font-size:12px;line-height:2;color:#e6e8e0}
-.instagram a {
-  display:inline-block;
-  border:1px solid white;
-  padding:16px 24px;
-  margin-top:20px;
-  font-size:10px;
-  letter-spacing:2px;
-}
-.instagram a:hover {background:white;color:var(--green)}
-
-footer {
-  background:#222d26;
-  color:var(--bg);
-  padding:65px 8% 25px;
-}
-.footer-top {
-  display:flex;
-  justify-content:space-between;
-  gap:30px;
-  padding-bottom:55px;
-}
-.footer-brand {font:500 29px 'Playfair Display',serif}
-.footer-brand span {color:#d28a6c}
-.footer-top p {font-size:11px;line-height:2;color:#b9c0b7}
-.footer-links {display:flex;gap:23px;flex-wrap:wrap}
-.footer-links a {font-size:9px;letter-spacing:1.5px}
-.footer-bottom {
-  border-top:1px solid #485249;
-  padding-top:22px;
-  color:#a9b0a6;
-  font-size:9px;
-  letter-spacing:1px;
-}
-
-@media(max-width:760px) {
-  header {height:auto;padding:22px 6%;display:block}
-  .brand {font-size:23px}
-  nav {margin-top:19px;gap:17px;flex-wrap:wrap}
-  nav a {font-size:9px}
-  nav .outline {padding:8px 10px}
-  .hero {min-height:610px;background-position:57% center}
-  .hero-content {padding:70px 7%}
-  .hero h1 {font-size:clamp(54px,13vw,77px)}
-  .hero-index {right:7%;bottom:20px}
-  .intro {padding:80px 7%}
-  .section {padding:25px 7% 80px}
-  .section-head {display:block}
-  .section-note {display:block;margin-top:15px}
-  .kyoto-grid {grid-template-columns:1fr}
-  .main-photo {min-height:460px}
-  .photo-caption {left:23px;bottom:25px}
-  .photo-caption h3 {font-size:39px}
-  .side-stories {display:grid;grid-template-columns:1fr 1fr;gap:15px}
-  .story-image {height:150px}
-  .story h3 {font-size:19px}
-  .story p {font-size:10px}
-  .quote {padding:75px 8%}
-  .osaka {padding:80px 7%}
-  .osaka-grid {grid-template-columns:1fr;gap:35px}
-  .osaka-images img {height:260px}
-  .osaka-images img:last-child {height:220px;margin-top:35px}
-  .guide {padding:80px 7%}
-  .guide-grid {grid-template-columns:1fr;gap:30px}
-  .instagram {margin:0 4% 75px;min-height:330px}
-  .footer-top {flex-direction:column}
-  .footer-links {gap:17px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#f7f5ef;color:#242820;font-family:'DM Sans',sans-serif}
+a{color:inherit;text-decoration:none}
+img{display:block;width:100%;object-fit:cover}
+header{height:76px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #e6e1d6;background:#f7f5ef}
+.logo{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;letter-spacing:.3px}
+.logo span{display:block;font-family:'DM Sans',sans-serif;font-size:9px;letter-spacing:4px;color:#9b7257;margin-top:3px}
+nav{display:flex;gap:28px;font-size:12px;letter-spacing:1px}
+nav a:hover{color:#a64e38}
+.hero{padding:76px 7% 62px;max-width:1500px;margin:auto}
+.eyebrow{font-size:10px;letter-spacing:4px;color:#a35b42;font-weight:700}
+h1{font-family:'Playfair Display',serif;font-size:clamp(44px,7vw,86px);line-height:1.08;font-weight:500;max-width:850px;margin:22px 0}
+.hero p{font-size:14px;line-height:2;color:#696b61;max-width:520px}
+.hero-image{height:clamp(300px,48vw,590px);margin-top:38px;position:relative;overflow:hidden}
+.hero-image img{height:100%;transition:transform .7s}
+.hero-image:hover img{transform:scale(1.025)}
+.hero-label{position:absolute;bottom:24px;left:26px;background:#f7f5ef;padding:13px 18px;font-size:10px;letter-spacing:2px}
+.section{padding:75px 7%;max-width:1500px;margin:auto}
+.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:30px}
+h2{font-family:'Playfair Display',serif;font-size:clamp(32px,4vw,48px);font-weight:500;margin-top:10px}
+.intro{font-size:13px;color:#777;line-height:1.8;max-width:400px}
+.featured{display:grid;grid-template-columns:1.25fr 1fr;background:#ebe8df;min-height:350px}
+.featured-image{height:100%;min-height:350px;overflow:hidden}
+.featured-image img{height:100%;transition:transform .6s}
+.featured:hover img{transform:scale(1.025)}
+.featured-copy{padding:45px;display:flex;flex-direction:column;justify-content:center}
+.featured-copy h3{font-family:'Playfair Display',serif;font-size:clamp(30px,4vw,46px);font-weight:500;line-height:1.2;margin:18px 0}
+.featured-copy p{font-size:13px;color:#696b61;line-height:2}
+.read{font-size:10px;letter-spacing:2px;font-weight:700;color:#a34e38;margin-top:28px}
+.destinations{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.destination{position:relative;height:380px;overflow:hidden}
+.destination img{height:100%;transition:transform .7s}
+.destination:hover img{transform:scale(1.04)}
+.destination:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.65))}
+.destination-text{position:absolute;z-index:1;bottom:27px;left:28px;color:white}
+.destination-text small{font-size:10px;letter-spacing:3px}
+.destination-text h3{font-family:'Playfair Display',serif;font-size:42px;font-weight:500}
+.tips{background:#e9e6dc;padding:70px 7%}
+.tips-inner{max-width:1300px;margin:auto}
+.tip-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:35px;margin-top:35px}
+.tip{border-top:1px solid #c9c4b8;padding-top:18px}
+.tip strong{font-family:'Playfair Display',serif;font-size:22px;font-weight:500}
+.tip p{font-size:12px;color:#696b61;line-height:1.9;margin-top:12px}
+footer{padding:45px 7%;background:#252b25;color:#f7f5ef;display:flex;justify-content:space-between;align-items:center;gap:20px}
+footer .logo span{color:#d1a78e}
+footer p{font-size:10px;color:#c7c8be}
+@media(max-width:700px){
+header{height:68px;padding:0 5%}
+.logo{font-size:18px}
+nav{gap:13px;font-size:10px}
+.hero{padding:55px 5% 40px}
+.hero-image{height:340px}
+.section{padding:55px 5%}
+.section-head{display:block}
+.intro{margin-top:15px}
+.featured{grid-template-columns:1fr}
+.featured-image{height:260px;min-height:260px}
+.featured-copy{padding:28px}
+.destinations{grid-template-columns:1fr}
+.destination{height:300px}
+.tip-grid{grid-template-columns:1fr;gap:25px}
+.tips{padding:55px 5%}
+footer{padding:35px 5%;display:block}
+footer p{margin-top:18px}
 }
 </style>
 </head>
-
 <body>
 
-<div class="announcement">
-THE ART OF DISCOVERING JAPAN · KYOTO & OSAKA
-</div>
-
 <header>
-  <a href="#" class="brand">Kansai <span>Travel</span> Guide.</a>
-  <nav>
-    <a href="#kyoto">Kyoto</a>
-    <a href="#osaka">Osaka</a>
-    <a href="#guide">Travel Tips</a>
-    <a href="#about" class="outline">About ↗</a>
-  </nav>
+<a href="/" class="logo">Kansai Travel Guide<span>KYOTO & OSAKA</span></a>
+<nav>
+<a href="#kyoto">KYOTO</a>
+<a href="#osaka">OSAKA</a>
+<a href="#tips">TRAVEL TIPS</a>
+</nav>
 </header>
 
 <main>
-
 <section class="hero">
-  <div class="hero-content">
-    <div class="eyebrow">A journey through the heart of Japan</div>
-    <h1>Beyond the<br><em>ordinary.</em></h1>
-    <p>
-      Discover the soul of Kansai.
-      Wander through ancient streets, find quiet moments in Kyoto,
-      and experience the vibrant spirit of Osaka.
-    </p>
-    <div class="hero-actions">
-      <a href="#kyoto" class="button-light">Explore Kansai ↗</a>
-      <a href="#guide" class="hero-text-link">Travel inspiration</a>
-    </div>
-  </div>
-  <div class="hero-index">JAPAN · KYOTO · OSAKA</div>
-</section>
-
-<section class="intro">
-  <div class="eyebrow red">Welcome to Kansai</div>
-  <h2>Where every journey<br>becomes a story.</h2>
-  <div class="rule"></div>
-  <p>
-    Ancient temples, peaceful gardens, lively food markets and hidden streets.
-    Kansai is a region where tradition and modern life exist side by side.
-    Discover the places and experiences that make Japan unforgettable.
-  </p>
+<div class="eyebrow">DISCOVER THE BEAUTY OF JAPAN</div>
+<h1>Find Your Own<br>Japan in Kansai.</h1>
+<p>From timeless temples and quiet streets to vibrant city life and unforgettable food. Discover the best of Kyoto and Osaka with us.</p>
+<div class="hero-image">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5b/Kiyomizudera_autumn.jpg" alt="Kiyomizu-dera temple surrounded by autumn foliage in Kyoto">
+<div class="hero-label">KYOTO, JAPAN — AUTUMN</div>
+</div>
 </section>
 
 <section class="section" id="kyoto">
-  <div class="section-head">
-    <div>
-      <div class="eyebrow red">01 / The cultural heart</div>
-      <h2>Discover Kyoto</h2>
-    </div>
-    <div class="section-note">TEMPLES · TRADITION · SEASONS</div>
-  </div>
+<div class="section-head">
+<div>
+<div class="eyebrow">EDITOR'S PICK · KYOTO</div>
+<h2>Stories from Kyoto</h2>
+</div>
+<p class="intro">Explore historic temples, beautiful seasonal scenery and the hidden charm of Japan's ancient capital.</p>
+</div>
 
-  <div class="kyoto-grid">
-    <a href="#guide" class="main-photo">
-      <img src="https://images.unsplash.com/photo-1478436127897-769e1b3f0f36?auto=format&fit=crop&w=1400&q=90" alt="Traditional Japanese temple scenery">
-      <div class="photo-caption">
-        <span>Explore the ancient capital</span>
-        <h3>Timeless Kyoto.</h3>
-        <p>Discover historic architecture, peaceful temple grounds and the atmosphere of old Japan.</p>
-      </div>
-    </a>
-
-    <div class="side-stories">
-      <article class="story">
-        <div class="story-image">
-          <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=900&q=85" alt="Japanese traditional streets">
-        </div>
-        <div class="category">01 — Local discoveries</div>
-        <h3>Streets of Kyoto</h3>
-        <p>Slow down and explore the charm of traditional neighbourhoods.</p>
-      </article>
-      <article class="story">
-        <div class="story-image">
-          <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=900&q=85" alt="Japanese seasonal scenery">
-        </div>
-        <div class="category">02 — Seasonal beauty</div>
-        <h3>Autumn in Japan</h3>
-        <p>Experience the changing seasons and beautiful natural scenery.</p>
-      </article>
-    </div>
-  </div>
+<a class="featured" href="/kiyomizu-autumn.html">
+<div class="featured-image">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5b/Kiyomizudera_autumn.jpg" alt="Autumn leaves at Kiyomizu-dera in Kyoto">
+</div>
+<div class="featured-copy">
+<div class="eyebrow">KYOTO · SEASONAL GUIDE</div>
+<h3>Kiyomizu-dera in Autumn</h3>
+<p>Discover one of Kyoto's most iconic temples, surrounded by brilliant autumn colors. Explore the best views, nearby streets and practical tips for your visit.</p>
+<div class="read">READ THE GUIDE ↗</div>
+</div>
+</a>
 </section>
 
-<section class="quote">
-  <div class="eyebrow">A philosophy of travel</div>
-  <h2>Sometimes the most beautiful moments are found along the way.</h2>
-  <p>Look beyond the landmarks. Discover the details. Experience Japan at your own pace.</p>
+<section class="section" id="osaka">
+<div class="section-head">
+<div>
+<div class="eyebrow">EXPLORE THE REGION</div>
+<h2>Two Cities, One Journey</h2>
+</div>
+<p class="intro">Experience two different sides of Kansai, each with its own atmosphere, culture and unforgettable moments.</p>
+</div>
+<div class="destinations">
+<a class="destination" href="/kiyomizu-autumn.html">
+<img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1400&q=85" alt="Traditional streets of Kyoto">
+<div class="destination-text"><small>TRADITION & CULTURE</small><h3>Kyoto</h3></div>
+</a>
+<a class="destination" href="#tips">
+<img src="https://images.unsplash.com/photo-1590559899731-a382839e5549?auto=format&fit=crop&w=1400&q=85" alt="Osaka city at night">
+<div class="destination-text"><small>FOOD & CITY LIFE</small><h3>Osaka</h3></div>
+</a>
+</div>
 </section>
 
-<section class="osaka" id="osaka">
-  <div class="osaka-grid">
-    <div class="osaka-copy">
-      <div class="eyebrow red">02 / The city of energy</div>
-      <h2>Feel the rhythm<br>of Osaka.</h2>
-      <p>
-        A city full of colour, character and incredible food.
-        Follow the lights, explore the shopping streets,
-        and experience the warm, lively spirit of Osaka.
-      </p>
-      <p>
-        From local favourites to unforgettable city views,
-        there is always something waiting around the corner.
-      </p>
-      <a href="#guide">DISCOVER OSAKA ↗</a>
-    </div>
-    <div class="osaka-images">
-      <img src="https://images.unsplash.com/photo-1590559899731-a382839e5549?auto=format&fit=crop&w=900&q=85" alt="Japanese city lights">
-      <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=900&q=85" alt="Japanese ramen cuisine">
-    </div>
-  </div>
+<section class="tips" id="tips">
+<div class="tips-inner">
+<div class="eyebrow">PLAN YOUR JOURNEY</div>
+<h2>Travel Better in Kansai.</h2>
+<div class="tip-grid">
+<div class="tip">
+<strong>Getting Around</strong>
+<p>Understand trains, transport cards and the easiest ways to travel between Kyoto and Osaka.</p>
+</div>
+<div class="tip">
+<strong>Local Food</strong>
+<p>Discover Japanese food culture, local specialties and the best ways to enjoy dining in Japan.</p>
+</div>
+<div class="tip">
+<strong>Travel Etiquette</strong>
+<p>Learn simple local customs to make your journey smoother and more respectful.</p>
+</div>
+</div>
+</div>
 </section>
-
-<section class="guide" id="guide">
-  <div class="guide-title">
-    <div class="eyebrow red">Plan your journey</div>
-    <h2>Travel with confidence.</h2>
-    <p>Ideas and inspiration for a smoother Kansai adventure.</p>
-  </div>
-  <div class="guide-grid">
-    <article class="guide-card">
-      <div class="number">01</div>
-      <h3>When to Visit</h3>
-      <p>Discover the seasons of Kansai, from spring blossoms to colourful autumn landscapes.</p>
-    </article>
-    <article class="guide-card">
-      <div class="number">02</div>
-      <h3>Getting Around</h3>
-      <p>Learn about trains, local transport and travelling between Kyoto and Osaka.</p>
-    </article>
-    <article class="guide-card">
-      <div class="number">03</div>
-      <h3>Local Experiences</h3>
-      <p>Explore food culture, neighbourhoods and experiences beyond the usual tourist routes.</p>
-    </article>
-  </div>
-</section>
-
-<section class="instagram" id="about">
-  <div class="instagram-content">
-    <div class="eyebrow">Follow our journey</div>
-    <h2>Discover more of Kansai.</h2>
-    <p>Beautiful places, travel inspiration and ideas for your next Japan adventure.</p>
-    <a href="https://www.instagram.com/kansaitravelguide/" target="_blank" rel="noopener noreferrer">
-      FOLLOW @KANSAITRAVELGUIDE ↗
-    </a>
-  </div>
-</section>
-
 </main>
 
 <footer>
-  <div class="footer-top">
-    <div>
-      <div class="footer-brand">Kansai <span>Travel</span> Guide.</div>
-      <p>Discover the beauty of Kyoto, Osaka<br>and the heart of Japan.</p>
-    </div>
-    <div class="footer-links">
-      <a href="#kyoto">KYOTO</a>
-      <a href="#osaka">OSAKA</a>
-      <a href="#guide">TRAVEL TIPS</a>
-      <a href="https://www.instagram.com/kansaitravelguide/" target="_blank" rel="noopener noreferrer">INSTAGRAM ↗</a>
-    </div>
-  </div>
-  <div class="footer-bottom">
-    © 2026 KANSAI TRAVEL GUIDE · ALL RIGHTS RESERVED
-  </div>
+<a href="/" class="logo">Kansai Travel Guide<span>KYOTO & OSAKA</span></a>
+<p>© 2026 KANSAI TRAVEL GUIDE. EXPLORE JAPAN.</p>
 </footer>
 
 </body>
