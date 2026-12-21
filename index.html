@@ -4,448 +4,367 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#f4f1e9">
-<meta name="description" content="Kansai Travel Guide — Discover Kyoto, Osaka and the hidden beauty of Japan.">
-<title>Kansai Travel Guide — A Journey Through Japan</title>
-
+<meta name="theme-color" content="#f5f2ea">
+<meta name="description" content="Kansai Travel Guide. Discover Kyoto, Osaka, Japanese culture, hidden places and unforgettable journeys.">
+<title>Kansai Travel Guide | Kyoto & Osaka, Japan</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
 
 <style>
 :root {
-  --cream: #f4f1e9;
-  --paper: #eae5d9;
-  --ink: #252c25;
-  --green: #263b32;
-  --red: #a84f3b;
-  --gold: #b99a69;
-  --muted: #77786e;
-  --line: #d8d2c5;
+  --bg:#f5f2ea;
+  --paper:#eae5d9;
+  --ink:#252d27;
+  --green:#283d32;
+  --red:#a64f3b;
+  --gold:#c3a276;
+  --muted:#77786e;
+  --line:#d8d2c5;
 }
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+* {box-sizing:border-box}
+html {scroll-behavior:smooth}
 body {
-  margin: 0;
-  background: var(--cream);
-  color: var(--ink);
-  font-family: 'DM Sans', sans-serif;
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:'DM Sans',sans-serif;
 }
-a { color: inherit; text-decoration: none; }
-img { display: block; width: 100%; height: 100%; object-fit: cover; }
-.serif { font-family: 'Playfair Display', serif; }
+a {color:inherit;text-decoration:none}
+img {display:block;width:100%;height:100%;object-fit:cover}
+.serif {font-family:'Playfair Display',serif}
 
 .announcement {
-  background: var(--green);
-  color: #eee8da;
-  text-align: center;
-  padding: 10px 15px;
-  font-size: 9px;
-  letter-spacing: 3px;
-  text-transform: uppercase;
+  background:var(--green);
+  color:#f5f2ea;
+  text-align:center;
+  padding:11px;
+  font-size:9px;
+  letter-spacing:3px;
 }
 header {
-  height: 86px;
-  padding: 0 7%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  border-bottom: 1px solid var(--line);
-  position: relative;
-  z-index: 5;
-  background: var(--cream);
+  height:86px;
+  padding:0 7%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border-bottom:1px solid var(--line);
 }
 .brand {
-  font-family: 'Playfair Display', serif;
-  font-size: 25px;
-  letter-spacing: -.8px;
+  font:600 25px 'Playfair Display',serif;
+  letter-spacing:-.7px;
 }
-.brand em { color: var(--red); font-style: normal; }
-.nav {
-  display: flex;
-  align-items: center;
-  gap: 32px;
+.brand span {color:var(--red)}
+nav {display:flex;gap:30px;align-items:center}
+nav a {
+  font-size:10px;
+  letter-spacing:1.5px;
+  text-transform:uppercase;
 }
-.nav a {
-  font-size: 10px;
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
-}
-.nav a:hover { color: var(--red); }
-.nav .nav-contact {
-  border: 1px solid var(--ink);
-  padding: 12px 17px;
-}
+nav a:hover {color:var(--red)}
+nav .outline {border:1px solid var(--ink);padding:12px 16px}
 
 .hero {
-  min-height: 690px;
-  position: relative;
-  display: flex;
-  align-items: center;
+  min-height:700px;
+  display:flex;
+  align-items:center;
+  position:relative;
+  color:white;
   background:
-    linear-gradient(90deg, rgba(20,29,24,.72), rgba(20,29,24,.25) 55%, rgba(20,29,24,.08)),
-    url('https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=2200&q=90') center 48% / cover;
-  color: white;
+    linear-gradient(90deg,rgba(18,29,23,.76),rgba(18,29,23,.23)),
+    url('https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=2200&q=90') center 48%/cover;
 }
-.hero-inner {
-  width: 100%;
-  padding: 90px 10%;
+.hero-content {padding:90px 10%;max-width:850px}
+.eyebrow {
+  font-size:10px;
+  letter-spacing:4px;
+  text-transform:uppercase;
 }
-.kicker {
-  font-size: 10px;
-  letter-spacing: 4px;
-  text-transform: uppercase;
-}
-.hero .kicker { color: #e7c69c; }
+.hero .eyebrow {color:#e8c59b}
 .hero h1 {
-  font: 500 clamp(55px, 8vw, 105px)/1.02 'Playfair Display', serif;
-  margin: 25px 0;
-  max-width: 780px;
+  font:500 clamp(58px,8vw,104px)/1.02 'Playfair Display',serif;
+  margin:25px 0;
 }
-.hero h1 i { font-weight: 500; }
-.hero-description {
-  max-width: 410px;
-  font-size: 13px;
-  line-height: 2.1;
-  color: #eee9df;
+.hero h1 em {font-weight:500}
+.hero p {
+  max-width:420px;
+  color:#eeeae1;
+  font-size:13px;
+  line-height:2.1;
 }
-.hero-actions {
-  display: flex;
-  gap: 25px;
-  align-items: center;
-  margin-top: 38px;
+.hero-actions {display:flex;gap:25px;align-items:center;margin-top:35px}
+.button-light {
+  background:var(--bg);
+  color:var(--ink);
+  padding:16px 23px;
+  font-size:10px;
+  letter-spacing:2px;
 }
-.primary-link {
-  display: inline-block;
-  background: var(--cream);
-  color: var(--ink);
-  padding: 16px 24px;
-  font-size: 10px;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-}
-.text-link {
-  font-size: 10px;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  border-bottom: 1px solid rgba(255,255,255,.7);
-  padding-bottom: 7px;
+.hero-text-link {
+  font-size:10px;
+  letter-spacing:2px;
+  border-bottom:1px solid white;
+  padding-bottom:7px;
 }
 .hero-index {
-  position: absolute;
-  right: 7%;
-  bottom: 40px;
-  font-size: 9px;
-  letter-spacing: 3px;
-  color: #eee9df;
+  position:absolute;
+  right:7%;
+  bottom:35px;
+  font-size:9px;
+  letter-spacing:3px;
 }
 
-.introduction {
-  padding: 120px 8% 110px;
-  text-align: center;
+.intro {
+  padding:115px 8%;
+  text-align:center;
 }
-.introduction .kicker,
-.section-kicker { color: var(--red); }
-.introduction h2 {
-  font: 500 clamp(36px, 5vw, 59px)/1.2 'Playfair Display', serif;
-  margin: 23px 0;
+.red {color:var(--red)}
+.intro h2 {
+  font:500 clamp(38px,5vw,59px)/1.2 'Playfair Display',serif;
+  margin:23px 0;
 }
-.introduction p {
-  max-width: 610px;
-  margin: auto;
-  color: var(--muted);
-  font-size: 13px;
-  line-height: 2.2;
-}
-.ornament {
-  width: 45px;
-  height: 1px;
-  background: var(--gold);
-  margin: 30px auto;
+.rule {height:1px;width:45px;background:var(--gold);margin:28px auto}
+.intro p {
+  max-width:630px;
+  margin:auto;
+  color:var(--muted);
+  font-size:13px;
+  line-height:2.2;
 }
 
-.destination {
-  padding: 40px 8% 115px;
-}
+.section {padding:40px 8% 110px}
 .section-head {
-  display: flex;
-  justify-content: space-between;
-  align-items: end;
-  margin-bottom: 38px;
+  display:flex;
+  justify-content:space-between;
+  align-items:end;
+  margin-bottom:38px;
 }
 .section-head h2 {
-  font: 500 clamp(38px, 5vw, 56px)/1.1 'Playfair Display', serif;
-  margin: 13px 0 0;
+  font:500 clamp(39px,5vw,57px) 'Playfair Display',serif;
+  margin:12px 0 0;
 }
-.section-number {
-  color: var(--muted);
-  font-size: 10px;
-  letter-spacing: 2px;
+.section-note {
+  color:var(--muted);
+  font-size:9px;
+  letter-spacing:2px;
 }
-.destination-grid {
-  display: grid;
-  grid-template-columns: 1.25fr .75fr;
-  gap: 25px;
+.kyoto-grid {
+  display:grid;
+  grid-template-columns:1.3fr .7fr;
+  gap:25px;
 }
-.destination-main {
-  position: relative;
-  min-height: 570px;
-  overflow: hidden;
-  color: white;
+.main-photo {
+  min-height:580px;
+  position:relative;
+  overflow:hidden;
+  color:white;
 }
-.destination-main img { position: absolute; inset: 0; transition: transform .7s; }
-.destination-main:hover img { transform: scale(1.04); }
-.destination-main:after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(0deg, rgba(13,23,17,.75), transparent 65%);
+.main-photo img {position:absolute;inset:0;transition:.7s}
+.main-photo:hover img {transform:scale(1.04)}
+.main-photo:after {
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(0deg,rgba(12,23,17,.8),transparent 65%);
 }
-.destination-main-copy {
-  position: absolute;
-  z-index: 1;
-  bottom: 42px;
-  left: 42px;
-  right: 35px;
+.photo-caption {
+  position:absolute;
+  z-index:1;
+  bottom:35px;
+  left:35px;
+  right:30px;
 }
-.destination-main-copy span {
-  font-size: 9px;
-  letter-spacing: 3px;
-  color: #e9c69d;
-  text-transform: uppercase;
+.photo-caption span {
+  color:#e8c59b;
+  font-size:9px;
+  letter-spacing:3px;
 }
-.destination-main-copy h3 {
-  font: 500 48px 'Playfair Display', serif;
-  margin: 12px 0;
+.photo-caption h3 {
+  font:500 49px 'Playfair Display',serif;
+  margin:12px 0;
 }
-.destination-main-copy p {
-  max-width: 420px;
-  color: #eee;
-  font-size: 12px;
-  line-height: 1.9;
+.photo-caption p {
+  max-width:420px;
+  font-size:12px;
+  line-height:1.9;
+  color:#eee;
 }
-.destination-main-copy b {
-  display: inline-block;
-  margin-top: 13px;
-  font-size: 10px;
-  font-weight: 500;
-  letter-spacing: 2px;
+.side-stories {display:flex;flex-direction:column;gap:25px}
+.story {flex:1}
+.story-image {height:210px;overflow:hidden}
+.story-image img {transition:.6s}
+.story:hover img {transform:scale(1.04)}
+.story .category {
+  margin-top:14px;
+  font-size:9px;
+  letter-spacing:2px;
+  color:var(--red);
 }
-.destination-side {
-  display: flex;
-  flex-direction: column;
-  gap: 25px;
+.story h3 {
+  font:500 24px 'Playfair Display',serif;
+  margin:8px 0;
 }
-.mini-story { flex: 1; }
-.mini-image {
-  height: 215px;
-  overflow: hidden;
-}
-.mini-image img { transition: transform .6s; }
-.mini-story:hover img { transform: scale(1.04); }
-.mini-story .category {
-  color: var(--red);
-  font-size: 9px;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  margin-top: 16px;
-}
-.mini-story h3 {
-  font: 500 25px 'Playfair Display', serif;
-  margin: 8px 0;
-}
-.mini-story p {
-  color: var(--muted);
-  font-size: 11px;
-  line-height: 1.8;
-  margin: 0;
+.story p {
+  font-size:11px;
+  color:var(--muted);
+  line-height:1.8;
+  margin:0;
 }
 
-.quote-band {
-  background: var(--green);
-  color: var(--cream);
-  padding: 95px 12%;
-  text-align: center;
+.quote {
+  padding:95px 10%;
+  background:var(--green);
+  color:var(--bg);
+  text-align:center;
 }
-.quote-band .kicker { color: #d7b68a; }
-.quote-band h2 {
-  font: 500 clamp(34px, 5vw, 60px)/1.25 'Playfair Display', serif;
-  max-width: 850px;
-  margin: 24px auto;
+.quote .eyebrow {color:#d9b88d}
+.quote h2 {
+  font:500 clamp(35px,5vw,58px)/1.25 'Playfair Display',serif;
+  margin:25px auto;
+  max-width:850px;
 }
-.quote-band p {
-  font-size: 12px;
-  color: #d2d4ca;
-  line-height: 2;
-}
+.quote p {font-size:12px;color:#d4d9d0;line-height:2}
 
-.osaka-section {
-  padding: 115px 8%;
-}
+.osaka {padding:115px 8%}
 .osaka-grid {
-  display: grid;
-  grid-template-columns: .85fr 1.15fr;
-  gap: 65px;
-  align-items: center;
+  display:grid;
+  grid-template-columns:.85fr 1.15fr;
+  gap:60px;
+  align-items:center;
 }
 .osaka-copy h2 {
-  font: 500 clamp(42px, 5vw, 62px)/1.1 'Playfair Display', serif;
-  margin: 18px 0;
+  font:500 clamp(43px,5vw,62px)/1.12 'Playfair Display',serif;
+  margin:20px 0;
 }
 .osaka-copy p {
-  color: var(--muted);
-  font-size: 13px;
-  line-height: 2.1;
+  color:var(--muted);
+  font-size:13px;
+  line-height:2.1;
 }
 .osaka-copy a {
-  display: inline-block;
-  margin-top: 23px;
-  color: var(--red);
-  font-size: 10px;
-  letter-spacing: 2px;
-  border-bottom: 1px solid var(--red);
-  padding-bottom: 8px;
+  display:inline-block;
+  color:var(--red);
+  border-bottom:1px solid var(--red);
+  padding-bottom:8px;
+  margin-top:20px;
+  font-size:10px;
+  letter-spacing:2px;
 }
 .osaka-images {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 15px;
-  align-items: start;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:15px;
 }
-.osaka-images img { height: 350px; }
-.osaka-images img:last-child { margin-top: 65px; height: 290px; }
+.osaka-images img {height:350px}
+.osaka-images img:last-child {margin-top:65px;height:290px}
 
-.guide-section {
-  background: var(--paper);
-  padding: 105px 8%;
+.guide {
+  background:var(--paper);
+  padding:100px 8%;
 }
-.guide-head { text-align: center; margin-bottom: 48px; }
-.guide-head h2 {
-  font: 500 clamp(37px, 5vw, 54px) 'Playfair Display', serif;
-  margin: 16px 0;
+.guide-title {text-align:center;margin-bottom:50px}
+.guide-title h2 {
+  font:500 clamp(38px,5vw,55px) 'Playfair Display',serif;
+  margin:18px 0;
 }
-.guide-cards {
-  display: grid;
-  grid-template-columns: repeat(3,1fr);
-  gap: 22px;
-}
-.guide-card {
-  border-top: 1px solid var(--line);
-  padding-top: 23px;
-}
-.guide-card .num {
-  color: var(--red);
-  font: italic 24px 'Playfair Display', serif;
+.guide-title p {font-size:12px;color:var(--muted)}
+.guide-grid {display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.guide-card {border-top:1px solid var(--line);padding-top:22px}
+.guide-card .number {
+  color:var(--red);
+  font:italic 25px 'Playfair Display',serif;
 }
 .guide-card h3 {
-  font: 500 23px 'Playfair Display', serif;
-  margin: 14px 0 9px;
+  font:500 23px 'Playfair Display',serif;
+  margin:14px 0 8px;
 }
-.guide-card p {
-  color: var(--muted);
-  font-size: 12px;
-  line-height: 1.9;
-}
+.guide-card p {font-size:12px;color:var(--muted);line-height:2}
 
 .instagram {
-  margin: 0 6% 100px;
-  min-height: 360px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  color: white;
+  margin:0 6% 100px;
+  min-height:370px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  color:white;
   background:
-    linear-gradient(rgba(24,37,29,.72), rgba(24,37,29,.72)),
-    url('https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=1800&q=85') center / cover;
+    linear-gradient(rgba(20,34,26,.75),rgba(20,34,26,.75)),
+    url('https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=1800&q=85') center/cover;
 }
-.instagram-inner { padding: 60px 20px; }
-.instagram .kicker { color: #e5c49b; }
+.instagram-content {padding:55px 20px}
+.instagram .eyebrow {color:#e5c49b}
 .instagram h2 {
-  font: 500 clamp(37px, 5vw, 55px) 'Playfair Display', serif;
-  margin: 20px 0;
+  font:500 clamp(38px,5vw,55px) 'Playfair Display',serif;
+  margin:20px 0;
 }
-.instagram p {
-  font-size: 12px;
-  color: #e4e5de;
-  line-height: 2;
-}
+.instagram p {font-size:12px;line-height:2;color:#e6e8e0}
 .instagram a {
-  display: inline-block;
-  margin-top: 20px;
-  border: 1px solid white;
-  padding: 15px 24px;
-  font-size: 10px;
-  letter-spacing: 2px;
+  display:inline-block;
+  border:1px solid white;
+  padding:16px 24px;
+  margin-top:20px;
+  font-size:10px;
+  letter-spacing:2px;
 }
+.instagram a:hover {background:white;color:var(--green)}
 
 footer {
-  background: #222d26;
-  color: var(--cream);
-  padding: 65px 8% 25px;
+  background:#222d26;
+  color:var(--bg);
+  padding:65px 8% 25px;
 }
-.footer-main {
-  display: flex;
-  justify-content: space-between;
-  gap: 35px;
-  padding-bottom: 55px;
+.footer-top {
+  display:flex;
+  justify-content:space-between;
+  gap:30px;
+  padding-bottom:55px;
 }
-.footer-brand {
-  font: 500 29px 'Playfair Display', serif;
-}
-.footer-brand em { color: #d28a6c; font-style: normal; }
-.footer-main p {
-  font-size: 11px;
-  line-height: 2;
-  color: #b9c0b7;
-}
-.footer-nav {
-  display: flex;
-  gap: 25px;
-  flex-wrap: wrap;
-  font-size: 9px;
-  letter-spacing: 1.5px;
-}
+.footer-brand {font:500 29px 'Playfair Display',serif}
+.footer-brand span {color:#d28a6c}
+.footer-top p {font-size:11px;line-height:2;color:#b9c0b7}
+.footer-links {display:flex;gap:23px;flex-wrap:wrap}
+.footer-links a {font-size:9px;letter-spacing:1.5px}
 .footer-bottom {
-  border-top: 1px solid #485249;
-  padding-top: 22px;
-  color: #a9b0a6;
-  font-size: 9px;
-  letter-spacing: 1px;
+  border-top:1px solid #485249;
+  padding-top:22px;
+  color:#a9b0a6;
+  font-size:9px;
+  letter-spacing:1px;
 }
 
-@media(max-width: 760px) {
-  header { height: auto; padding: 22px 6%; display: block; }
-  .brand { font-size: 23px; }
-  .nav { margin-top: 19px; gap: 18px; flex-wrap: wrap; }
-  .nav a { font-size: 9px; }
-  .nav .nav-contact { padding: 8px 10px; }
-  .hero { min-height: 610px; background-position: 58% center; }
-  .hero-inner { padding: 70px 7%; }
-  .hero h1 { font-size: clamp(53px, 13vw, 76px); }
-  .hero-index { right: 7%; bottom: 22px; }
-  .introduction { padding: 80px 7%; }
-  .destination { padding: 25px 7% 80px; }
-  .section-head { display: block; }
-  .section-number { display: block; margin-top: 16px; }
-  .destination-grid { grid-template-columns: 1fr; }
-  .destination-main { min-height: 460px; }
-  .destination-main-copy { left: 24px; bottom: 25px; }
-  .destination-main-copy h3 { font-size: 39px; }
-  .destination-side { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
-  .mini-image { height: 150px; }
-  .mini-story h3 { font-size: 20px; }
-  .mini-story p { font-size: 10px; }
-  .quote-band { padding: 75px 8%; }
-  .osaka-section { padding: 80px 7%; }
-  .osaka-grid { grid-template-columns: 1fr; gap: 35px; }
-  .osaka-images img { height: 260px; }
-  .osaka-images img:last-child { height: 220px; margin-top: 35px; }
-  .guide-section { padding: 80px 7%; }
-  .guide-cards { grid-template-columns: 1fr; gap: 30px; }
-  .instagram { margin: 0 4% 75px; min-height: 330px; }
-  .footer-main { flex-direction: column; }
-  .footer-nav { gap: 17px; }
+@media(max-width:760px) {
+  header {height:auto;padding:22px 6%;display:block}
+  .brand {font-size:23px}
+  nav {margin-top:19px;gap:17px;flex-wrap:wrap}
+  nav a {font-size:9px}
+  nav .outline {padding:8px 10px}
+  .hero {min-height:610px;background-position:57% center}
+  .hero-content {padding:70px 7%}
+  .hero h1 {font-size:clamp(54px,13vw,77px)}
+  .hero-index {right:7%;bottom:20px}
+  .intro {padding:80px 7%}
+  .section {padding:25px 7% 80px}
+  .section-head {display:block}
+  .section-note {display:block;margin-top:15px}
+  .kyoto-grid {grid-template-columns:1fr}
+  .main-photo {min-height:460px}
+  .photo-caption {left:23px;bottom:25px}
+  .photo-caption h3 {font-size:39px}
+  .side-stories {display:grid;grid-template-columns:1fr 1fr;gap:15px}
+  .story-image {height:150px}
+  .story h3 {font-size:19px}
+  .story p {font-size:10px}
+  .quote {padding:75px 8%}
+  .osaka {padding:80px 7%}
+  .osaka-grid {grid-template-columns:1fr;gap:35px}
+  .osaka-images img {height:260px}
+  .osaka-images img:last-child {height:220px;margin-top:35px}
+  .guide {padding:80px 7%}
+  .guide-grid {grid-template-columns:1fr;gap:30px}
+  .instagram {margin:0 4% 75px;min-height:330px}
+  .footer-top {flex-direction:column}
+  .footer-links {gap:17px}
 }
 </style>
 </head>
@@ -453,155 +372,150 @@ footer {
 <body>
 
 <div class="announcement">
-A TRAVEL JOURNAL FOR THE CURIOUS · KYOTO & OSAKA
+THE ART OF DISCOVERING JAPAN · KYOTO & OSAKA
 </div>
 
 <header>
-  <a href="#" class="brand">Kansai <em>Travel</em> Guide.</a>
-  <nav class="nav">
+  <a href="#" class="brand">Kansai <span>Travel</span> Guide.</a>
+  <nav>
     <a href="#kyoto">Kyoto</a>
     <a href="#osaka">Osaka</a>
     <a href="#guide">Travel Tips</a>
-    <a href="#about" class="nav-contact">Our Story ↗</a>
+    <a href="#about" class="outline">About ↗</a>
   </nav>
 </header>
 
 <main>
 
 <section class="hero">
-  <div class="hero-inner">
-    <div class="kicker">The art of travelling in Japan</div>
-    <h1>Beyond the<br><i>ordinary.</i></h1>
-    <p class="hero-description">
+  <div class="hero-content">
+    <div class="eyebrow">A journey through the heart of Japan</div>
+    <h1>Beyond the<br><em>ordinary.</em></h1>
+    <p>
       Discover the soul of Kansai.
       Wander through ancient streets, find quiet moments in Kyoto,
-      and taste the vibrant spirit of Osaka.
+      and experience the vibrant spirit of Osaka.
     </p>
     <div class="hero-actions">
-      <a class="primary-link" href="#kyoto">Explore the region ↗</a>
-      <a class="text-link" href="#guide">Travel inspiration</a>
+      <a href="#kyoto" class="button-light">Explore Kansai ↗</a>
+      <a href="#guide" class="hero-text-link">Travel inspiration</a>
     </div>
   </div>
-  <div class="hero-index">JAPAN · 34° N / 135° E</div>
+  <div class="hero-index">JAPAN · KYOTO · OSAKA</div>
 </section>
 
-<section class="introduction">
-  <div class="kicker">Welcome to Kansai</div>
-  <h2 class="serif">A different side of Japan<br>is waiting for you.</h2>
-  <div class="ornament"></div>
+<section class="intro">
+  <div class="eyebrow red">Welcome to Kansai</div>
+  <h2>Where every journey<br>becomes a story.</h2>
+  <div class="rule"></div>
   <p>
-    Some journeys are remembered for the places we visit.
-    Others are remembered for the little moments in between.
-    Kansai is a region of timeless traditions, beautiful landscapes,
-    remarkable food and unexpected discoveries.
+    Ancient temples, peaceful gardens, lively food markets and hidden streets.
+    Kansai is a region where tradition and modern life exist side by side.
+    Discover the places and experiences that make Japan unforgettable.
   </p>
 </section>
 
-<section class="destination" id="kyoto">
+<section class="section" id="kyoto">
   <div class="section-head">
     <div>
-      <div class="kicker section-kicker">01 / The cultural heart</div>
+      <div class="eyebrow red">01 / The cultural heart</div>
       <h2>Discover Kyoto</h2>
     </div>
-    <div class="section-number">TEMPLES · SEASONS · TRADITION</div>
+    <div class="section-note">TEMPLES · TRADITION · SEASONS</div>
   </div>
 
-  <div class="destination-grid">
-    <a class="destination-main" href="#guide">
-      <img src="https://images.unsplash.com/photo-1478436127897-769e1b3f0f36?auto=format&fit=crop&w=1400&q=90" alt="Japanese temple architecture">
-      <div class="destination-main-copy">
+  <div class="kyoto-grid">
+    <a href="#guide" class="main-photo">
+      <img src="https://images.unsplash.com/photo-1478436127897-769e1b3f0f36?auto=format&fit=crop&w=1400&q=90" alt="Traditional Japanese temple scenery">
+      <div class="photo-caption">
         <span>Explore the ancient capital</span>
         <h3>Timeless Kyoto.</h3>
-        <p>Quiet temple gardens, traditional streets and the beauty of a city shaped by centuries of history.</p>
-        <b>DISCOVER KYOTO &nbsp; ↗</b>
+        <p>Discover historic architecture, peaceful temple grounds and the atmosphere of old Japan.</p>
       </div>
     </a>
 
-    <div class="destination-side">
-      <article class="mini-story">
-        <div class="mini-image">
-          <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=900&q=85" alt="Traditional Japanese streets">
+    <div class="side-stories">
+      <article class="story">
+        <div class="story-image">
+          <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=900&q=85" alt="Japanese traditional streets">
         </div>
-        <div class="category">01 — Local streets</div>
-        <h3>Old Kyoto, New Memories</h3>
-        <p>Slow down and discover the atmosphere of traditional Japan.</p>
+        <div class="category">01 — Local discoveries</div>
+        <h3>Streets of Kyoto</h3>
+        <p>Slow down and explore the charm of traditional neighbourhoods.</p>
       </article>
-      <article class="mini-story">
-        <div class="mini-image">
+      <article class="story">
+        <div class="story-image">
           <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=900&q=85" alt="Japanese seasonal scenery">
         </div>
         <div class="category">02 — Seasonal beauty</div>
-        <h3>The Colours of Autumn</h3>
-        <p>Experience the changing seasons and the beauty of nature.</p>
+        <h3>Autumn in Japan</h3>
+        <p>Experience the changing seasons and beautiful natural scenery.</p>
       </article>
     </div>
   </div>
 </section>
 
-<section class="quote-band">
-  <div class="kicker">The spirit of Japan</div>
-  <h2>Find beauty in the details.<br>Take time to wander.</h2>
-  <p>Not just the famous sights. Discover the moments that make a journey yours.</p>
+<section class="quote">
+  <div class="eyebrow">A philosophy of travel</div>
+  <h2>Sometimes the most beautiful moments are found along the way.</h2>
+  <p>Look beyond the landmarks. Discover the details. Experience Japan at your own pace.</p>
 </section>
 
-<section class="osaka-section" id="osaka">
+<section class="osaka" id="osaka">
   <div class="osaka-grid">
     <div class="osaka-copy">
-      <div class="kicker section-kicker">02 / The city of energy</div>
+      <div class="eyebrow red">02 / The city of energy</div>
       <h2>Feel the rhythm<br>of Osaka.</h2>
       <p>
-        A city that comes alive after dark.
-        Follow the lights, explore lively shopping streets,
-        and discover why food is at the heart of Osaka's culture.
+        A city full of colour, character and incredible food.
+        Follow the lights, explore the shopping streets,
+        and experience the warm, lively spirit of Osaka.
       </p>
       <p>
-        From casual local favourites to unforgettable city views,
-        Osaka offers something around every corner.
+        From local favourites to unforgettable city views,
+        there is always something waiting around the corner.
       </p>
-      <a href="#guide">EXPLORE OSAKA &nbsp; ↗</a>
+      <a href="#guide">DISCOVER OSAKA ↗</a>
     </div>
     <div class="osaka-images">
-      <img src="https://images.unsplash.com/photo-1590559899731-a382839e5549?auto=format&fit=crop&w=900&q=85" alt="Japan city atmosphere">
-      <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=900&q=85" alt="Japanese food">
+      <img src="https://images.unsplash.com/photo-1590559899731-a382839e5549?auto=format&fit=crop&w=900&q=85" alt="Japanese city lights">
+      <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=900&q=85" alt="Japanese ramen cuisine">
     </div>
   </div>
 </section>
 
-<section class="guide-section" id="guide">
-  <div class="guide-head">
-    <div class="kicker section-kicker">Plan your journey</div>
+<section class="guide" id="guide">
+  <div class="guide-title">
+    <div class="eyebrow red">Plan your journey</div>
     <h2>Travel with confidence.</h2>
-    <p style="color:var(--muted);font-size:12px;line-height:2">
-      Useful inspiration for a smoother, more memorable Kansai trip.
-    </p>
+    <p>Ideas and inspiration for a smoother Kansai adventure.</p>
   </div>
-
-  <div class="guide-cards">
+  <div class="guide-grid">
     <article class="guide-card">
-      <div class="num">01</div>
+      <div class="number">01</div>
       <h3>When to Visit</h3>
-      <p>Discover the seasons of Kansai, from cherry blossoms in spring to colourful autumn landscapes.</p>
+      <p>Discover the seasons of Kansai, from spring blossoms to colourful autumn landscapes.</p>
     </article>
     <article class="guide-card">
-      <div class="num">02</div>
+      <div class="number">02</div>
       <h3>Getting Around</h3>
-      <p>Understand trains, local transport and practical ways to travel between Kyoto and Osaka.</p>
+      <p>Learn about trains, local transport and travelling between Kyoto and Osaka.</p>
     </article>
     <article class="guide-card">
-      <div class="num">03</div>
+      <div class="number">03</div>
       <h3>Local Experiences</h3>
-      <p>Explore food culture, neighbourhoods and experiences that make your visit more meaningful.</p>
+      <p>Explore food culture, neighbourhoods and experiences beyond the usual tourist routes.</p>
     </article>
   </div>
 </section>
 
 <section class="instagram" id="about">
-  <div class="instagram-inner">
-    <div class="kicker">Follow the journey</div>
-    <h2>See more of Kansai.</h2>
-    <p>Travel inspiration, beautiful places and ideas for your next Japan adventure.</p>
-    <a href="https://www.instagram.com/kansai.travel.guide/" target="_blank" rel="noopener noreferrer">
-      FOLLOW ON INSTAGRAM ↗
+  <div class="instagram-content">
+    <div class="eyebrow">Follow our journey</div>
+    <h2>Discover more of Kansai.</h2>
+    <p>Beautiful places, travel inspiration and ideas for your next Japan adventure.</p>
+    <a href="https://www.instagram.com/kansaitravelguide/" target="_blank" rel="noopener noreferrer">
+      FOLLOW @KANSAITRAVELGUIDE ↗
     </a>
   </div>
 </section>
@@ -609,20 +523,20 @@ A TRAVEL JOURNAL FOR THE CURIOUS · KYOTO & OSAKA
 </main>
 
 <footer>
-  <div class="footer-main">
+  <div class="footer-top">
     <div>
-      <div class="footer-brand">Kansai <em>Travel</em> Guide.</div>
+      <div class="footer-brand">Kansai <span>Travel</span> Guide.</div>
       <p>Discover the beauty of Kyoto, Osaka<br>and the heart of Japan.</p>
     </div>
-    <div class="footer-nav">
+    <div class="footer-links">
       <a href="#kyoto">KYOTO</a>
       <a href="#osaka">OSAKA</a>
       <a href="#guide">TRAVEL TIPS</a>
-      <a href="https://www.instagram.com/kansai.travel.guide/" target="_blank" rel="noopener noreferrer">INSTAGRAM ↗</a>
+      <a href="https://www.instagram.com/kansaitravelguide/" target="_blank" rel="noopener noreferrer">INSTAGRAM ↗</a>
     </div>
   </div>
   <div class="footer-bottom">
-    © 2026 KANSAI TRAVEL GUIDE · MADE FOR THE CURIOUS TRAVELLER
+    © 2026 KANSAI TRAVEL GUIDE · ALL RIGHTS RESERVED
   </div>
 </footer>
 
