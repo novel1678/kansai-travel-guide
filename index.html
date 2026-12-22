@@ -4,75 +4,75 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Discover Kyoto and Osaka with Kansai Travel Guide. Explore temples, food, culture and travel tips for your Japan trip.">
-<title>Kansai Travel Guide | Discover Kyoto & Osaka</title>
+<meta name="description" content="Explore Kyoto and Osaka with Kansai Travel Guide. Discover temples, autumn colors, Japanese food and practical travel itineraries.">
+<title>Kansai Travel Guide | Explore Kyoto & Osaka</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:#f7f5ef;color:#242820;font-family:'DM Sans',sans-serif}
-a{color:inherit;text-decoration:none}
-img{display:block;width:100%;object-fit:cover}
-header{height:76px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #e6e1d6;background:#f7f5ef}
-.logo{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;letter-spacing:.3px}
-.logo span{display:block;font-family:'DM Sans',sans-serif;font-size:9px;letter-spacing:4px;color:#9b7257;margin-top:3px}
-nav{display:flex;gap:28px;font-size:12px;letter-spacing:1px}
-nav a:hover{color:#a64e38}
-.hero{padding:76px 7% 62px;max-width:1500px;margin:auto}
-.eyebrow{font-size:10px;letter-spacing:4px;color:#a35b42;font-weight:700}
-h1{font-family:'Playfair Display',serif;font-size:clamp(44px,7vw,86px);line-height:1.08;font-weight:500;max-width:850px;margin:22px 0}
-.hero p{font-size:14px;line-height:2;color:#696b61;max-width:520px}
-.hero-image{height:clamp(300px,48vw,590px);margin-top:38px;position:relative;overflow:hidden}
-.hero-image img{height:100%;transition:transform .7s}
-.hero-image:hover img{transform:scale(1.025)}
-.hero-label{position:absolute;bottom:24px;left:26px;background:#f7f5ef;padding:13px 18px;font-size:10px;letter-spacing:2px}
-.section{padding:75px 7%;max-width:1500px;margin:auto}
-.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:30px}
-h2{font-family:'Playfair Display',serif;font-size:clamp(32px,4vw,48px);font-weight:500;margin-top:10px}
-.intro{font-size:13px;color:#777;line-height:1.8;max-width:400px}
-.featured{display:grid;grid-template-columns:1.25fr 1fr;background:#ebe8df;min-height:350px}
-.featured-image{height:100%;min-height:350px;overflow:hidden}
-.featured-image img{height:100%;transition:transform .6s}
-.featured:hover img{transform:scale(1.025)}
-.featured-copy{padding:45px;display:flex;flex-direction:column;justify-content:center}
-.featured-copy h3{font-family:'Playfair Display',serif;font-size:clamp(30px,4vw,46px);font-weight:500;line-height:1.2;margin:18px 0}
-.featured-copy p{font-size:13px;color:#696b61;line-height:2}
-.read{font-size:10px;letter-spacing:2px;font-weight:700;color:#a34e38;margin-top:28px}
-.destinations{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-.destination{position:relative;height:380px;overflow:hidden}
-.destination img{height:100%;transition:transform .7s}
+body{background:#f7f5ef;color:#282b25;font-family:'DM Sans',sans-serif}
+a{text-decoration:none;color:inherit}
+header{height:76px;padding:0 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #e5e0d5}
+.logo{font-family:'Playfair Display',serif;font-size:22px;font-weight:700}
+.logo span{display:block;font-family:'DM Sans',sans-serif;font-size:9px;letter-spacing:4px;color:#a16a50;margin-top:3px}
+nav{display:flex;gap:25px;font-size:11px;letter-spacing:1px}
+nav a:hover{color:#a15c42}
+.hero{padding:80px 7% 65px;max-width:1500px;margin:auto}
+.eyebrow{font-size:10px;letter-spacing:4px;color:#a15c42;font-weight:700}
+h1,h2,h3{font-family:'Playfair Display',serif;font-weight:500}
+h1{font-size:clamp(48px,7vw,88px);line-height:1.08;margin:22px 0}
+.hero p{font-size:14px;line-height:2;color:#696b61;max-width:550px}
+.hero-photo{height:clamp(300px,45vw,550px);margin-top:40px;overflow:hidden}
+.hero-photo img{width:100%;height:100%;object-fit:cover}
+.section{padding:70px 7%;max-width:1500px;margin:auto}
+.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:35px}
+h2{font-size:clamp(34px,4vw,48px);margin-top:12px}
+.section-head p{font-size:13px;line-height:1.9;color:#777;max-width:380px}
+.articles{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.article{background:#eeece4;display:block;overflow:hidden;transition:transform .3s}
+.article:hover{transform:translateY(-5px)}
+.article-photo{height:300px;overflow:hidden}
+.article-photo img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.article:hover .article-photo img{transform:scale(1.04)}
+.article-copy{padding:28px 30px 32px}
+.article-number{font-size:10px;letter-spacing:3px;color:#a15c42}
+.article h3{font-size:32px;line-height:1.2;margin:14px 0}
+.article p{font-size:13px;line-height:1.9;color:#696b61}
+.read{display:inline-block;margin-top:22px;font-size:10px;letter-spacing:2px;color:#a15c42;font-weight:700}
+.destinations{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.destination{height:350px;position:relative;overflow:hidden}
+.destination img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
 .destination:hover img{transform:scale(1.04)}
 .destination:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.65))}
-.destination-text{position:absolute;z-index:1;bottom:27px;left:28px;color:white}
+.destination-text{position:absolute;z-index:1;bottom:25px;left:28px;color:white}
 .destination-text small{font-size:10px;letter-spacing:3px}
-.destination-text h3{font-family:'Playfair Display',serif;font-size:42px;font-weight:500}
-.tips{background:#e9e6dc;padding:70px 7%}
+.destination-text h3{font-size:42px;margin-top:5px}
+.tips{background:#eae7de;padding:70px 7%}
 .tips-inner{max-width:1300px;margin:auto}
-.tip-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:35px;margin-top:35px}
-.tip{border-top:1px solid #c9c4b8;padding-top:18px}
-.tip strong{font-family:'Playfair Display',serif;font-size:22px;font-weight:500}
-.tip p{font-size:12px;color:#696b61;line-height:1.9;margin-top:12px}
-footer{padding:45px 7%;background:#252b25;color:#f7f5ef;display:flex;justify-content:space-between;align-items:center;gap:20px}
-footer .logo span{color:#d1a78e}
+.tip-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:35px}
+.tip{border-top:1px solid #c9c4b8;padding-top:20px}
+.tip h3{font-size:23px}
+.tip p{font-size:12px;line-height:1.9;color:#696b61;margin-top:12px}
+footer{background:#252b25;color:#f7f5ef;padding:42px 7%;display:flex;justify-content:space-between;align-items:center}
+footer .logo span{color:#d0a78e}
 footer p{font-size:10px;color:#c7c8be}
 @media(max-width:700px){
-header{height:68px;padding:0 5%}
+header{padding:0 5%;height:68px}
 .logo{font-size:18px}
-nav{gap:13px;font-size:10px}
+nav{gap:12px;font-size:9px}
 .hero{padding:55px 5% 40px}
-.hero-image{height:340px}
+.hero-photo{height:320px}
 .section{padding:55px 5%}
 .section-head{display:block}
-.intro{margin-top:15px}
-.featured{grid-template-columns:1fr}
-.featured-image{height:260px;min-height:260px}
-.featured-copy{padding:28px}
+.section-head p{margin-top:15px}
+.articles{grid-template-columns:1fr;gap:22px}
+.article-photo{height:250px}
+.article-copy{padding:25px}
 .destinations{grid-template-columns:1fr}
-.destination{height:300px}
-.tip-grid{grid-template-columns:1fr;gap:25px}
+.destination{height:290px}
 .tips{padding:55px 5%}
+.tip-grid{grid-template-columns:1fr;gap:25px}
 footer{padding:35px 5%;display:block}
 footer p{margin-top:18px}
 }
@@ -90,36 +90,52 @@ footer p{margin-top:18px}
 </header>
 
 <main>
+
 <section class="hero">
 <div class="eyebrow">DISCOVER THE BEAUTY OF JAPAN</div>
 <h1>Find Your Own<br>Japan in Kansai.</h1>
-<p>From timeless temples and quiet streets to vibrant city life and unforgettable food. Discover the best of Kyoto and Osaka with us.</p>
-<div class="hero-image">
-<img src="https://upload.wikimedia.org/wikipedia/commons/5/5b/Kiyomizudera_autumn.jpg" alt="Kiyomizu-dera temple surrounded by autumn foliage in Kyoto">
-<div class="hero-label">KYOTO, JAPAN — AUTUMN</div>
+<p>From ancient temples and beautiful seasonal scenery to vibrant city streets and unforgettable food. Discover Kyoto and Osaka with Kansai Travel Guide.</p>
+<div class="hero-photo">
+<img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1800&q=90" alt="Traditional Kyoto streets">
 </div>
 </section>
 
 <section class="section" id="kyoto">
 <div class="section-head">
 <div>
-<div class="eyebrow">EDITOR'S PICK · KYOTO</div>
-<h2>Stories from Kyoto</h2>
+<div class="eyebrow">EXPLORE OUR TRAVEL GUIDES</div>
+<h2>Discover Kyoto</h2>
 </div>
-<p class="intro">Explore historic temples, beautiful seasonal scenery and the hidden charm of Japan's ancient capital.</p>
+<p>Carefully selected destinations and practical guides to help you experience the best of Kyoto.</p>
 </div>
 
-<a class="featured" href="/kiyomizu-autumn.html">
-<div class="featured-image">
-<img src="https://upload.wikimedia.org/wikipedia/commons/5/5b/Kiyomizudera_autumn.jpg" alt="Autumn leaves at Kiyomizu-dera in Kyoto">
+<div class="articles">
+
+<a class="article" href="/kiyomizu-autumn.html">
+<div class="article-photo">
+<img src="https://images.unsplash.com/photo-1478436127897-769e1b3f0f36?auto=format&fit=crop&w=1200&q=90" alt="Japanese shrine and traditional Kyoto scenery">
 </div>
-<div class="featured-copy">
-<div class="eyebrow">KYOTO · SEASONAL GUIDE</div>
+<div class="article-copy">
+<div class="article-number">01 · SEASONAL KYOTO GUIDE</div>
 <h3>Kiyomizu-dera in Autumn</h3>
-<p>Discover one of Kyoto's most iconic temples, surrounded by brilliant autumn colors. Explore the best views, nearby streets and practical tips for your visit.</p>
+<p>Discover one of Kyoto's most iconic temples, beautiful autumn scenery and the historic streets of Higashiyama.</p>
 <div class="read">READ THE GUIDE ↗</div>
 </div>
 </a>
+
+<a class="article" href="/kyoto-1-day-itinerary.html">
+<div class="article-photo">
+<img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1200&q=90" alt="Kyoto traditional townscape">
+</div>
+<div class="article-copy">
+<div class="article-number">02 · COMPLETE TRAVEL ITINERARY</div>
+<h3>The Perfect 1-Day Kyoto Itinerary</h3>
+<p>Explore Fushimi Inari, Kiyomizu-dera, Gion and Nishiki Market in one unforgettable day.</p>
+<div class="read">READ THE GUIDE ↗</div>
+</div>
+</a>
+
+</div>
 </section>
 
 <section class="section" id="osaka">
@@ -128,11 +144,12 @@ footer p{margin-top:18px}
 <div class="eyebrow">EXPLORE THE REGION</div>
 <h2>Two Cities, One Journey</h2>
 </div>
-<p class="intro">Experience two different sides of Kansai, each with its own atmosphere, culture and unforgettable moments.</p>
+<p>Experience two different sides of Kansai, each with its own culture, atmosphere and unforgettable moments.</p>
 </div>
+
 <div class="destinations">
-<a class="destination" href="/kiyomizu-autumn.html">
-<img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1400&q=85" alt="Traditional streets of Kyoto">
+<a class="destination" href="#kyoto">
+<img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1400&q=85" alt="Kyoto traditional streets">
 <div class="destination-text"><small>TRADITION & CULTURE</small><h3>Kyoto</h3></div>
 </a>
 <a class="destination" href="#tips">
@@ -148,20 +165,21 @@ footer p{margin-top:18px}
 <h2>Travel Better in Kansai.</h2>
 <div class="tip-grid">
 <div class="tip">
-<strong>Getting Around</strong>
-<p>Understand trains, transport cards and the easiest ways to travel between Kyoto and Osaka.</p>
+<h3>Getting Around</h3>
+<p>Learn how to use trains, transport cards and local routes to travel around Kansai.</p>
 </div>
 <div class="tip">
-<strong>Local Food</strong>
-<p>Discover Japanese food culture, local specialties and the best ways to enjoy dining in Japan.</p>
+<h3>Local Food</h3>
+<p>Discover Japanese food culture, local specialties and memorable dining experiences.</p>
 </div>
 <div class="tip">
-<strong>Travel Etiquette</strong>
-<p>Learn simple local customs to make your journey smoother and more respectful.</p>
+<h3>Travel Etiquette</h3>
+<p>Understand local customs and enjoy a comfortable and respectful trip in Japan.</p>
 </div>
 </div>
 </div>
 </section>
+
 </main>
 
 <footer>
